@@ -20,6 +20,16 @@ For this test, data is produced in software. Every 100000 event window tags, 16 
 | 1      | 2(x8)   | 2(x2)  |      ~30kHz  |         ~6kHz | ~6kHz  , at 40MB/s down to 5.3kHz, ~70MB/s down to 4.5kHz           |
 
 
+# Load DTC firmware
+First get the firmware from 
+
+
+
+`ssh root@mu2edaq08 bash /home/mu2ecrv/program_both_DTCs_AL9.sh /home/mu2ecrv/DTC_Firmware/DTC2024Aug05_14_22.1/DTC.bit`
+
+
+
+
 
 
 
