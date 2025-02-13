@@ -20,8 +20,10 @@ For this test, data is produced in software. Every 100000 event window tags, 16 
 | 1      | 2(x8)   | 2(x2)  |      ~30kHz  |         ~6kHz | ~6kHz  , at 40MB/s down to 5.3kHz, ~70MB/s down to 4.5kHz           |
 
 
-# HOWO
+# HOWTO
 See https://github.com/Mu2e/otsdaq_mu2e_crv/wiki/HOWTO
+Contains:
+- leading DTC firmware
 
 
 
